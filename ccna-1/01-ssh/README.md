@@ -14,11 +14,11 @@ PC-A — S1 — R1
 
 ## Skills demonstrated
 - Basic device hardening (hostname, domain, banner, encrypted passwords)
-- RSA key generation (`crypto key generate rsa`)
+- RSA key generation (\`crypto key generate rsa\`)
 - SSH server configuration on router and switch
-- VTY lines with `transport input ssh` and `login local`
+- VTY lines with \`transport input ssh\` and \`login local\`
 - Local user database authentication
 - SSH client use from PC-A and router-to-router
 
 ## Files
-- `configure-network-devices-with-ssh.pkt` — Packet Tracer topology
+- \`configure-network-devices-with-ssh.pkt\` — Packet Tracer topology

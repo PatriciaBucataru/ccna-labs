@@ -21,4 +21,4 @@ PC-A - S1 - R1
 - SSH client use from PC-A and router-to-router
 
 ## Files
-- \configure-network-devices-with-ssh.pkt\ - Packet Tracer topology
+- `configure-network-devices-with-ssh.pkt` - Packet Tracer topology

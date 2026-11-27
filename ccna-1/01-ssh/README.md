@@ -3,12 +3,12 @@
 Configure a router and switch for secure remote management via SSH, replacing Telnet.
 
 ## Topology
-PC-A — S1 — R1
+PC-A - S1 - R1
 
 ## Addressing
 | Device | Interface | IP            | Mask            | Gateway     |
 |--------|-----------|---------------|-----------------|-------------|
-| R1     | G0/0/1    | 192.168.1.1   | 255.255.255.0   | —           |
+| R1     | G0/0/1    | 192.168.1.1   | 255.255.255.0   | -           |
 | S1     | VLAN 1    | 192.168.1.11  | 255.255.255.0   | 192.168.1.1 |
 | PC-A   | NIC       | 192.168.1.254 | 255.255.255.0   | 192.168.1.1 |
 
